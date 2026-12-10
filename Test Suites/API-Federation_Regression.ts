@@ -180,13 +180,6 @@
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>7acb60dc-e864-479c-b684-dd54a28607eb</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/API/Federation/Response_Comparison_AL_vs_Nodes/File_Counts/TC03_Federation_FileCountsByDescription</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
       <guid>7a675b89-2d6d-4c5d-a851-763e6ff117e7</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>

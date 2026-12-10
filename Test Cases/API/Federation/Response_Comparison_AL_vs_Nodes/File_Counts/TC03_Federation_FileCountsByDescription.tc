@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
-   <description></description>
+   <description>MANUAL RUN ONLY - not part of API-Federation_Regression. This test is very heavy: /file/by/description/count returns one entry per distinct description (KidsFirst alone returned about 1.2 million values, roughly 97 MB of JSON, in about 84 seconds) and sometimes a 502. Each run prints and logs that body several times, which can slow Katalon Studio significantly. Run it on its own when needed, ideally in console mode.</description>
    <name>TC03_Federation_FileCountsByDescription</name>
    <tag></tag>
    <comment></comment>
